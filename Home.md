@@ -1,3 +1,5 @@
+`electron-packager ~/Developer/Quizzly/quizzly-client/ QuizzlyApp --version=1.3.5 --out=~/Applications --overwrite --icon=~/Downloads/QuizzlyLogo.png.icns`
+
 ## Quizzly Quickstart
 
 `git clone <repo_url>`
